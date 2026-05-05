@@ -1,0 +1,22 @@
+{
+  "name": "untitled-ui",
+  "version": "0.2.1",
+  "description": "Connects Claude to the Untitled UI React MCP server (OAuth) for browsing components, pulling page templates, and using icons.",
+  "author": {
+    "name": "Ben Hofstetter"
+  },
+  "homepage": "https://www.untitledui.com/react",
+  "license": "MIT",
+  "keywords": [
+    "untitled-ui",
+    "react",
+    "components",
+    "page-templates",
+    "icons",
+    "ui",
+    "design-system",
+    "tailwind",
+    "mcp",
+    "oauth"
+  ]
+}
